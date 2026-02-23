@@ -1,0 +1,16 @@
+{
+  "questions": [
+    {
+      "q": "What is indexed?",
+      "a": "Text chunks from documents and references to image files are indexed."
+    },
+    {
+      "q": "Can this run without an API key?",
+      "a": "Yes. The local generator mode uses retrieved snippets without calling external models."
+    },
+    {
+      "q": "How do I use Azure OpenAI?",
+      "a": "Set AZURE_OPENAI_ENDPOINT, AZURE_OPENAI_API_KEY, AZURE_OPENAI_DEPLOYMENT and run query with --generator azureopenai."
+    }
+  ]
+}

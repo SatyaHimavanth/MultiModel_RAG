@@ -1,0 +1,22 @@
+Core components in this repository:
+
+1) ingest.py
+- Reads files from a directory recursively.
+- Splits long text into overlapping chunks.
+- Creates image records for supported image formats.
+
+2) embedder.py
+- Encodes text and image inputs using CLIP.
+- Normalizes vectors for cosine-like similarity with inner product search.
+
+3) store.py
+- Persists vectors to a FAISS index.
+- Stores record metadata and content in JSONL.
+
+4) pipeline.py
+- Orchestrates ingestion, retrieval, and generation.
+- Supports local answer generation plus OpenAI and Azure OpenAI.
+
+5) generator.py
+- Builds grounded context from retrieval hits.
+- Produces answers using selected model backend.

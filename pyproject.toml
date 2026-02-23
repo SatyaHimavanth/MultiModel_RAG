@@ -1,0 +1,30 @@
+[project]
+name = "multimodel-rag"
+version = "0.1.0"
+description = "Multimodal RAG with CLIP + FAISS"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "faiss-cpu>=1.11.0",
+    "numpy>=2.3.2",
+    "open-clip-torch>=2.32.0",
+    "openai>=1.108.1",
+    "pillow>=11.3.0",
+    "pypdf>=5.9.0",
+    "python-dotenv>=1.1.1",
+    "torch>=2.8.0",
+    "tqdm>=4.67.1",
+]
+
+[project.scripts]
+multimodal-rag = "multimodal_rag.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["multimodal_rag"]
